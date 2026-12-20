@@ -50,6 +50,7 @@ This repository contains projects, tutorials, tools & resources with UI/UX Effec
 
 ### Prototyping software
 - [Figma](https://www.figma.com/)
+- [Kite (kite.new)](https://kite.new) - Agent-first design tool with full Figma-class editing. Humans + agents on one canvas. Hosted MCP.
 - [AdobeXD](https://www.adobe.com/products/xd.html) 
 
 ### 2D Animations Software
